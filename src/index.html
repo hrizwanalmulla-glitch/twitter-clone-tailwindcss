@@ -1,0 +1,876 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/output.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-black text-white">
+    <div class="flex items-start container mx-auto">
+      <div class="  w-72 ml-2 h-screen fixed top-0 left-0 bg-black p-4">
+        <div class="logo invert ml-8 mt-1 hover:cursor-pointer">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            class="w-8 r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk"
+          >
+            <g>
+              <path
+                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 2.818L18.81 20.182h-2.447L5.29 2.818h2.447z"
+              ></path>
+            </g>
+          </svg>
+        </div>
+        <div class="sidebar mt-2 gap-1">
+          <ul class="flex flex-col text-[22px]">
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full font-black"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-3xl"
+                >home</span
+              ><span class="hidden md:block">Home </span>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-3xl"
+                >search</span
+              >
+              <span class="hidden md:block">Explore </span>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-3xl"
+                >notifications</span
+              >
+              <span class="hidden md:block">Notifications</span>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-neutral-200 w-fit px-2 text-3xl"
+              >
+                person_add
+              </span>
+              <span class="hidden md:block">Follow </span>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-2xl"
+                >mail</span
+              >
+              <span class="hidden md:block"> Chat </span>
+            </li>
+            <li
+              class="text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <button class="flex items-center gap-4 text-gray-200 w-fit px-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 33 32"
+                  fill="currentColor"
+                  class="w-6 h-6 text-black dark:text-gray-200 text-3xl"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 2.288.746 7.241-1.938 9.955-2.683 2.714-6.417 2.31-9.83 1.954l-2.728 1.745c5.347 2.697 11.84 2.782 15.898-1.324 2.219-2.255 4.216-7.692 2.284-11.693l.008.009c-1.351-5.878.332-8.227 2.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-2.837-2.707-2.175-9.446.1-12.755 2.42-2.449 6.388-2.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-2.483 2.523-4.579 8.94-2.697 13.561 1.405 2.454-.899 5.898-2.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"
+                  />
+                </svg>
+
+                <span class="hidden md:block">Grok </span>
+              </button>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-3xl"
+                >person</span
+              >
+              <span class="hidden md:block"> Profile </span>
+            </li>
+            <li
+              class="flex text-gray-200 w-fit hover:cursor-pointer gap-2 px-5 py-2 hover:bg-gray-900 hover:rounded-full"
+            >
+              <span
+                class="material-symbols-outlined text-black dark:text-gray-200 w-fit px-2 text-3xl"
+                >pending</span
+              >
+              <span class="hidden md:block"> More </span>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="flex justify-center items-center hover:cursor-pointer hover:bg-gray-200 bg-white text-black font-bold text-center mt-4 ml-6  w-60 border rounded-3xl h-12 botext-gray-200 300"
+        >
+          Post
+        </div>
+
+        <div class="flex mt-8  ml-8 gap-2 hover:cursor-pointer">
+          <div
+            class="flex justify-center items-center bg-purple-500 w-10 h-10 border-none rounded-[5rem] p-2"
+          >
+            H
+          </div>
+          <div class="flex-col font-bold">
+            Hussain Rizwa ...
+            <div class="font-normal text-neutral-500">@hrizwan458</div>
+          </div>
+          <div class="ml-3 mt-3 font-extrabold">...</div>
+        </div>
+      </div>
+
+      <div
+        class="max-w-[600px] ml-72 border border-y-black border-x-neutral-600"
+      >
+        <div
+          class="start flex backdrop-blur-md sticky top-0 z-10 border-b border-neutral-600 h-14"
+        >
+          <div
+            class="absolute w-16 h-1 rounded-full bg-blue-500 bottom-0 left-[20%]"
+          ></div>
+          <div
+            class="foryou flex justify-center items-center w-1/2 h-12 hover:bg-gray-950 hover:cursor-pointer font-bold"
+          >
+            For you
+          </div>
+          <div
+            class="following flex justify-center items-center w-1/2 h-12 hover:bg-gray-950 text-neutral-400 hover:cursor-pointer"
+          >
+            Following
+          </div>
+        </div>
+
+        <div class="h-32 border border-x-0 border-y-neutral-600">
+          <div class="flex mt-5 ml-5 gap-2">
+            <div
+              class="flex justify-center items-center hover:cursor-pointer bg-purple-500 w-10 h-10 border-none rounded-[5rem] p-2"
+            >
+              H
+            </div>
+            <div class="flex-col pt-2 text-xl text-neutral-500">
+              What's happening?
+            </div>
+          </div>
+
+          <div class="flex ml-16 mt-5">
+            <div class="flex gap-4 justify-center">
+              <span
+                class="material-symbols-outlined text-xl hover:cursor-pointer text-blue-400"
+              >
+                imagesmode
+              </span>
+              <span
+                class="material-symbols-outlined text-xl hover:cursor-pointer text-blue-400"
+              >
+                gif_box
+              </span>
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 33 32"
+                fill="currentColor"
+                class="w-6 mt-0.5 h-6 text-black hover:cursor-pointer dark:text-blue-400 text-xl"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 2.288.746 7.241-1.938 9.955-2.683 2.714-6.417 2.31-9.83 1.954l-2.728 1.745c5.347 2.697 11.84 2.782 15.898-1.324 2.219-2.255 4.216-7.692 2.284-11.693l.008.009c-1.351-5.878.332-8.227 2.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-2.837-2.707-2.175-9.446.1-12.755 2.42-2.449 6.388-2.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-2.483 2.523-4.579 8.94-2.697 13.561 1.405 2.454-.899 5.898-2.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"
+                />
+              </svg>
+              <span
+                class="material-symbols-outlined text-xl hover:cursor-pointer text-blue-400"
+              >
+                ballot
+              </span>
+              <span
+                class="material-symbols-outlined text-xl hover:cursor-pointer text-blue-400"
+              >
+                sentiment_satisfied
+              </span>
+              <span
+                class="material-symbols-outlined text-xl hover:cursor-pointer text-blue-400"
+              >
+                calendar_clock
+              </span>
+              <span class="material-symbols-outlined text-xl text-blue-800"
+                >location_on</span
+              >
+            </div>
+            <div
+              class="ml-52 flex w-16 h-9 font-bold rounded-full justify-center items-center text-gray-900 bg-neutral-500"
+            >
+              Post
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="posts h-auto w-auto border border-x-0 border-t-0 border-y-neutral-600"
+        >
+          <div class="flex ml-5 mt-3">
+            <div class="">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/2008546467615580160/57KcqsTA_400x400.jpg"
+                class="w-10 h-10 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div class="flex font-bold ml-2 relative text-neutral-100">
+              Elon Musk
+              <div class="">
+                <svg
+                  viewBox="0 0 22 22"
+                  aria-label="Verified account"
+                  role="img"
+                  class="mt-1.5 ml-1 w-4 h-4 r-4qtqp9 r-yyyyoo r-1xvli5t r-bnwqim r-lrvibr r-m6rgpd r-f9ja8p r-og9te1 r-3t4u6i"
+                  data-testid="icon-verified"
+                >
+                  <g>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-a"
+                      x1="4.411"
+                      x2="18.083"
+                      y1="2.495"
+                      y2="21.508"
+                    >
+                      <stop offset="0" stop-color="#f4e72a"></stop>
+                      <stop offset=".539" stop-color="#cd8105"></stop>
+                      <stop offset=".68" stop-color="#cb7b00"></stop>
+                      <stop offset="1" stop-color="#f4ec26"></stop>
+                      <stop offset="1" stop-color="#f4e72a"></stop>
+                    </linearGradient>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-b"
+                      x1="5.355"
+                      x2="16.361"
+                      y1="3.395"
+                      y2="19.133"
+                    >
+                      <stop offset="0" stop-color="#f9e87f"></stop>
+                      <stop offset=".406" stop-color="#e2b719"></stop>
+                      <stop offset=".989" stop-color="#e2b719"></stop>
+                    </linearGradient>
+                    <g clip-rule="evenodd" fill-rule="evenodd">
+                      <path
+                        d="M13.324 3.848L11 1.6 8.676 3.848l-3.201-.453-.559 3.184L2.06 8.095 3.48 11l-1.42 2.904 2.856 1.516.559 3.184 3.201-.452L11 20.4l2.324-2.248 3.201.452.559-3.184 2.856-1.516L18.52 11l1.42-2.905-2.856-1.516-.559-3.184zm-7.09 7.575l3.428 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-a)"
+                      ></path>
+                      <path
+                        d="M13.101 4.533L11 2.5 8.899 4.533l-2.895-.41-.505 2.88-2.583 1.37L4.2 11l-1.284 2.627 2.583 1.37.505 2.88 2.895-.41L11 19.5l2.101-2.033 2.895.41.505-2.88 2.583-1.37L17.8 11l1.284-2.627-2.583-1.37-.505-2.88zm-6.868 6.89l3.429 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-b)"
+                      ></path>
+                      <path
+                        d="M6.233 11.423l3.429 3.428 5.65-6.17.038-.033-.005 1.398-5.683 6.206-3.429-3.429-.003-1.405.005.003z"
+                        fill="#d18800"
+                      ></path>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="absolute ml-40 text-neutral-500">@elonmusk . 6h</div>
+            <div class="absolute ml-12 mt-5 text-neutral-200">
+              X is the set of all things
+            </div>
+            <div class="absolute">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 33 32"
+                fill="currentColor"
+                class="w-5 h-5 ml-[31rem] mt-1 text-black dark:text-neutral-500 text-3xl hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 2.288.746 7.241-1.938 9.955-2.683 2.714-6.417 2.31-9.83 1.954l-2.728 1.745c5.347 2.697 11.84 2.782 15.898-1.324 2.219-2.255 4.216-7.692 2.284-11.693l.008.009c-1.351-5.878.332-8.227 2.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-2.837-2.707-2.175-9.446.1-12.755 2.42-2.449 6.388-2.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-2.483 2.523-4.579 8.94-2.697 13.561 1.405 2.454-.899 5.898-2.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"
+                />
+              </svg>
+            </div>
+            <div
+              class="absolute font-black text-neutral-500 ml-[33rem] hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+            >
+              ...
+            </div>
+          </div>
+
+          <div
+            class="img w-80 ml-16 mt-4 border border-neutral-700 rounded-2xl"
+          >
+            <img
+              alt="Image"
+              draggable="true"
+              src="https://pbs.twimg.com/media/HA8KXBQbcAA6-KZ?format=jpg&amp;name=small"
+              class="border-0 rounded-2xl css-9pa8cd"
+            />
+          </div>
+          <div class="icons flex justify-evenly my-3 text-sm text-neutral-500">
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined">
+                chat_bubble </span
+              >4.9k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-green-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> repeat </span>5k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-pink-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> favorite </span
+              >56k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> bar_chart </span
+              >5.3M
+            </div>
+            <div class="icons flex justify-center items-cente">
+              <span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+              >
+                bookmark </span
+              ><span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+                >upload</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="posts h-auto w-auto border border-x-0 border-t-0 border-y-neutral-600"
+        >
+          <div class="flex ml-5 mt-3">
+            <div class="">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/1966394257612115968/6aYRLmAx_400x400.jpg"
+                class="css-9pa8cd w-10 h-10 rounded-xs"
+              />
+            </div>
+            <div class="flex font-bold ml-2 relative text-neutral-100">
+              FC Barcelona
+              <div class="">
+                <svg
+                  viewBox="0 0 22 22"
+                  aria-label="Verified account"
+                  role="img"
+                  class="mt-1.5 ml-1 w-4 h-4 r-4qtqp9 r-yyyyoo r-1xvli5t r-bnwqim r-lrvibr r-m6rgpd r-f9ja8p r-og9te1 r-3t4u6i"
+                  data-testid="icon-verified"
+                >
+                  <g>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-a"
+                      x1="4.411"
+                      x2="18.083"
+                      y1="2.495"
+                      y2="21.508"
+                    >
+                      <stop offset="0" stop-color="#f4e72a"></stop>
+                      <stop offset=".539" stop-color="#cd8105"></stop>
+                      <stop offset=".68" stop-color="#cb7b00"></stop>
+                      <stop offset="1" stop-color="#f4ec26"></stop>
+                      <stop offset="1" stop-color="#f4e72a"></stop>
+                    </linearGradient>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-b"
+                      x1="5.355"
+                      x2="16.361"
+                      y1="3.395"
+                      y2="19.133"
+                    >
+                      <stop offset="0" stop-color="#f9e87f"></stop>
+                      <stop offset=".406" stop-color="#e2b719"></stop>
+                      <stop offset=".989" stop-color="#e2b719"></stop>
+                    </linearGradient>
+                    <g clip-rule="evenodd" fill-rule="evenodd">
+                      <path
+                        d="M13.324 3.848L11 1.6 8.676 3.848l-3.201-.453-.559 3.184L2.06 8.095 3.48 11l-1.42 2.904 2.856 1.516.559 3.184 3.201-.452L11 20.4l2.324-2.248 3.201.452.559-3.184 2.856-1.516L18.52 11l1.42-2.905-2.856-1.516-.559-3.184zm-7.09 7.575l3.428 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-a)"
+                      ></path>
+                      <path
+                        d="M13.101 4.533L11 2.5 8.899 4.533l-2.895-.41-.505 2.88-2.583 1.37L4.2 11l-1.284 2.627 2.583 1.37.505 2.88 2.895-.41L11 19.5l2.101-2.033 2.895.41.505-2.88 2.583-1.37L17.8 11l1.284-2.627-2.583-1.37-.505-2.88zm-6.868 6.89l3.429 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-b)"
+                      ></path>
+                      <path
+                        d="M6.233 11.423l3.429 3.428 5.65-6.17.038-.033-.005 1.398-5.683 6.206-3.429-3.429-.003-1.405.005.003z"
+                        fill="#d18800"
+                      ></path>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="absolute ml-44 text-neutral-500">
+              @FCBarcelona . 19h
+            </div>
+            <div class="absolute ml-12 mt-5 text-neutral-200">
+              Lamine Yamal energy.
+            </div>
+            <div class="absolute">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 33 32"
+                fill="currentColor"
+                class="w-5 h-5 ml-[31rem] mt-1 text-black dark:text-neutral-500 text-3xl hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 2.288.746 7.241-1.938 9.955-2.683 2.714-6.417 2.31-9.83 1.954l-2.728 1.745c5.347 2.697 11.84 2.782 15.898-1.324 2.219-2.255 4.216-7.692 2.284-11.693l.008.009c-1.351-5.878.332-8.227 2.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-2.837-2.707-2.175-9.446.1-12.755 2.42-2.449 6.388-2.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-2.483 2.523-4.579 8.94-2.697 13.561 1.405 2.454-.899 5.898-2.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"
+                />
+              </svg>
+            </div>
+            <div
+              class="absolute font-black text-neutral-500 ml-[33rem] hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+            >
+              ...
+            </div>
+          </div>
+
+          <div
+            class="img w-80 ml-16 mt-4 border border-neutral-700 rounded-2xl"
+          >
+            <img
+              style="
+                display: block;
+                -webkit-user-select: none;
+                margin: auto;
+                cursor: zoom-in;
+                background-color: hsl(0, 0%, 90%);
+                transition: background-color 300ms;
+              "
+              src="https://pbs.twimg.com/media/HAvp-xgWEAAqQ2y?format=jpg&amp;name=small"
+              width="510"
+              height="633"
+              class="border-0 rounded-2xl"
+            />
+          </div>
+          <div class="icons flex justify-evenly my-3 text-sm text-neutral-500">
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined">
+                chat_bubble </span
+              >867
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-green-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> repeat </span
+              >3.4k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-pink-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> favorite </span
+              >2.7k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> bar_chart </span
+              >44k
+            </div>
+            <div class="icons flex justify-center items-cente">
+              <span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+              >
+                bookmark </span
+              ><span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+                >upload</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="posts h-auto w-auto border border-x-0 border-t-0 border-y-neutral-600"
+        >
+          <div class="flex ml-5 mt-3">
+            <div class="">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/1951062124270096384/61d3VzXN_400x400.jpg"
+                class="h-10 w-10 rounded-xs css-9pa8cd"
+              />
+            </div>
+            <div class="flex font-bold ml-2 relative text-neutral-100">
+              Sky Sports Premier League
+              <div class="">
+                <svg
+                  viewBox="0 0 22 22"
+                  aria-label="Verified account"
+                  role="img"
+                  class="mt-1.5 ml-1 w-4 h-4 r-4qtqp9 r-yyyyoo r-1xvli5t r-bnwqim r-lrvibr r-m6rgpd r-f9ja8p r-og9te1 r-3t4u6i"
+                  data-testid="icon-verified"
+                >
+                  <g>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-a"
+                      x1="4.411"
+                      x2="18.083"
+                      y1="2.495"
+                      y2="21.508"
+                    >
+                      <stop offset="0" stop-color="#f4e72a"></stop>
+                      <stop offset=".539" stop-color="#cd8105"></stop>
+                      <stop offset=".68" stop-color="#cb7b00"></stop>
+                      <stop offset="1" stop-color="#f4ec26"></stop>
+                      <stop offset="1" stop-color="#f4e72a"></stop>
+                    </linearGradient>
+                    <linearGradient
+                      gradientUnits="userSpaceOnUse"
+                      id="25-b"
+                      x1="5.355"
+                      x2="16.361"
+                      y1="3.395"
+                      y2="19.133"
+                    >
+                      <stop offset="0" stop-color="#f9e87f"></stop>
+                      <stop offset=".406" stop-color="#e2b719"></stop>
+                      <stop offset=".989" stop-color="#e2b719"></stop>
+                    </linearGradient>
+                    <g clip-rule="evenodd" fill-rule="evenodd">
+                      <path
+                        d="M13.324 3.848L11 1.6 8.676 3.848l-3.201-.453-.559 3.184L2.06 8.095 3.48 11l-1.42 2.904 2.856 1.516.559 3.184 3.201-.452L11 20.4l2.324-2.248 3.201.452.559-3.184 2.856-1.516L18.52 11l1.42-2.905-2.856-1.516-.559-3.184zm-7.09 7.575l3.428 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-a)"
+                      ></path>
+                      <path
+                        d="M13.101 4.533L11 2.5 8.899 4.533l-2.895-.41-.505 2.88-2.583 1.37L4.2 11l-1.284 2.627 2.583 1.37.505 2.88 2.895-.41L11 19.5l2.101-2.033 2.895.41.505-2.88 2.583-1.37L17.8 11l1.284-2.627-2.583-1.37-.505-2.88zm-6.868 6.89l3.429 3.428 5.683-6.206-1.347-1.247-4.4 4.795-2.072-2.072z"
+                        fill="url(#25-b)"
+                      ></path>
+                      <path
+                        d="M6.233 11.423l3.429 3.428 5.65-6.17.038-.033-.005 1.398-5.683 6.206-3.429-3.429-.003-1.405.005.003z"
+                        fill="#d18800"
+                      ></path>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="absolute ml-72 text-neutral-500">
+              @SkySportsPL . Feb 11
+            </div>
+            <div class="absolute ml-12 mt-5 text-neutral-200">
+              BREAKING: Thomas Frank has been sacked by Tottenham Hotspur
+            </div>
+            <div class="absolute">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 33 32"
+                fill="currentColor"
+                class="w-5 h-5 ml-[31rem] mt-1 text-black dark:text-neutral-500 text-3xl hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 2.288.746 7.241-1.938 9.955-2.683 2.714-6.417 2.31-9.83 1.954l-2.728 1.745c5.347 2.697 11.84 2.782 15.898-1.324 2.219-2.255 4.216-7.692 2.284-11.693l.008.009c-1.351-5.878.332-8.227 2.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-2.837-2.707-2.175-9.446.1-12.755 2.42-2.449 6.388-2.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-2.483 2.523-4.579 8.94-2.697 13.561 1.405 2.454-.899 5.898-2.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"
+                />
+              </svg>
+            </div>
+            <div
+              class="absolute font-black text-neutral-500 ml-[33rem] hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 rounded-full"
+            >
+              ...
+            </div>
+          </div>
+
+          <div
+            class="img w-80 ml-16 mt-4 border border-neutral-700 rounded-2xl"
+          >
+            <img
+              alt="Image"
+              draggable="true"
+              src="https://pbs.twimg.com/media/HA3m493bUAA8POU?format=jpg&amp;name=large"
+              class="border-0 rounded-2xl css-9pa8cd"
+            />
+          </div>
+          <div class="icons flex justify-evenly my-3 text-sm text-neutral-500">
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined">
+                chat_bubble </span
+              >1.6k
+            </div>
+            <div
+              class="iicons flex justify-center items-center hover:text-green-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> repeat </span
+              >12.4k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-pink-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> favorite </span
+              >5.9k
+            </div>
+            <div
+              class="icons flex justify-center items-center hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+            >
+              <span class="text-xl material-symbols-outlined"> bar_chart </span
+              >67k
+            </div>
+            <div class="icons flex justify-center items-cente">
+              <span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+              >
+                bookmark </span
+              ><span
+                class="text-xl material-symbols-outlined hover:text-blue-500 hover:cursor-pointer hover:bg-gray-900 p-1 rounded-full"
+                >upload</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-2xl sticky top-0 overflow-y-auto space-y-4 hidden lg:block">
+        <div class="search">
+          <input
+            type="text"
+            class="border rounded-full border-neutral-600 w-80 p-2 ml-10 mt-1"
+            placeholder="Search"
+          />
+        </div>
+
+        <div
+          class="sub w-80 h-40 border-neutral-600 ml-10 mt-3 border rounded-2xl"
+        >
+          <div class="subscribe font-bold text-xl ml-4 mt-4 text-neutral-200">
+            Subscribe to Premium
+          </div>
+          <div class="ml-4 mt-1.5">
+            Subscribe to unlock new features and if eligible, receive a share of
+            revenue.
+          </div>
+          <div
+            class="subbtn flex items-center justify-center hover:cursor-pointer hover:bg-blue-600 ml-4 mt-3 p-2 w-28 border-none font-semibold rounded-full bg-blue-500"
+          >
+            Subscribe
+          </div>
+        </div>
+
+        <div
+          class="sub w-80 h-96 border-neutral-600 ml-10 mt-3 border rounded-2xl"
+        >
+          <div class="news font-bold text-xl text-neutral-200 ml-4 mt-4">
+            Today's News
+          </div>
+
+          <div class="ml-4 mt-9 font-bold text-sm hover:cursor-pointer">
+            Aseefa Bhutto Zardari Celebrates 33rd Bithday at Zayed Human
+            Fraternity Award
+          </div>
+          <div class="flex gap-3 ml-5 mt-1 hover:cursor-pointer">
+            <div class="flex">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/2014011827848671232/DdhQpVQ7_400x400.jpg"
+                class="w-8 h-8 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div
+              class="mt-1 text-neutral-500 font-medium text-xs hover:cursor-pointer"
+            >
+              3 days ago . News . 11.1k posts
+            </div>
+          </div>
+
+          <div class="ml-4 mt-9 font-bold text-sm hover:cursor-pointer">
+            Lahore Revives Basant Kite Festival After 18-Year ban
+          </div>
+          <div class="flex gap-3 ml-5 mt-1 hover:cursor-pointer">
+            <div class="flex">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/1295628621114212352/y89oDsuP_400x400.jpg"
+                class="w-8 h-8 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div
+              class="mt-1 text-neutral-500 font-medium text-xs hover:cursor-pointer"
+            >
+              2 days ago . News . 14.7k posts
+            </div>
+          </div>
+
+          <div class="ml-4 mt-9 font-bold text-sm hover:cursor-pointer">
+            Pakistan Marks Kashmir Solidarity Day With Rallies and Security
+            Plegdes
+          </div>
+          <div class="flex gap-3 ml-5 mt-1 hover:cursor-pointer">
+            <div class="flex">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/556859456634376193/9xdL1Zg9_400x400.jpeg"
+                class="w-7 h-7 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div
+              class="mt-1 text-neutral-500 font-medium text-xs hover:cursor-pointer"
+            >
+              1 days ago . News . 6,889 posts
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="trending news w-80 h-96 border-neutral-600 ml-10 mt-7 border rounded-2xl"
+        >
+          <div class="happning font-bold text-xl text-neutral-200 ml-4 mt-4">
+            What's happening
+          </div>
+
+          <div class="flex mt-3 ml-4 hover:cursor-pointer">
+            <div class="flex-col font-normal pb-2 text-neutral-500">
+              Trending in Pakistan
+              <div class="font-extrabold text-neutral-200">Gurbaz</div>
+            </div>
+            <div class="ml-32 mt-2 font-extrabold text-neutral-500">...</div>
+          </div>
+
+          <div class="flex mt-3 ml-4 hover:cursor-pointer">
+            <div class="flex-col font-normal pb-2 text-neutral-500">
+              Sports . Trending
+              <div class="font-extrabold text-neutral-200">Nasser Hussain</div>
+            </div>
+            <div class="ml-32 mt-2 font-extrabold text-neutral-500">...</div>
+          </div>
+
+          <div class="flex mt-3 ml-4 hover:cursor-pointer">
+            <div class="flex-col font-normal pb-2 text-neutral-500">
+              Trending in Pakistan
+              <div class="font-extrabold text-neutral-200">#IslamabadBlast</div>
+            </div>
+            <div class="ml-32 mt-2 font-extrabold text-neutral-500">...</div>
+          </div>
+
+          <div class="flex mt-3 ml-4 hover:cursor-pointer">
+            <div class="flex-col font-normal pb-2 text-neutral-500">
+              Trending in Pakistan
+              <div class="font-extrabold text-neutral-200">Muhsin Naqvi</div>
+            </div>
+            <div class="ml-32 mt-2 font-extrabold text-neutral-500">...</div>
+          </div>
+          <div class="ml-6 mt-7 text-blue-400 hover:cursor-pointer">
+            Show more
+          </div>
+        </div>
+
+        <div class="w-80 h-80 border-neutral-600 ml-10 mt-7 border rounded-2xl">
+          <div class="happning font-bold text-xl text-neutral-200 ml-4 mt-4">
+            Who to follow
+          </div>
+
+          <div class="flex mt-5 ml-4 gap-2 hover:cursor-pointer">
+            <div class="flex justify-center items-center">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/596667015332372480/cImoNiMr_400x400.jpg"
+                class="w-10 h-10 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div class="flex-col font-medium">
+              Muhammad Taqi U...
+              <div class="font-normal pb-2 text-neutral-500">
+                @muftitaqiusmani
+              </div>
+            </div>
+            <div
+              class="w-20 p-2 h-8 ml-1 mt-2 flex justify-center items-center bg-neutral-100 text-black border-none border rounded-full font-medium"
+            >
+              Follow
+            </div>
+          </div>
+
+          <div class="flex mt-2 ml-4 gap-2 hover:cursor-pointer">
+            <div class="flex justify-center items-center">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/1927842220918382592/OWxaGF-r_400x400.jpg"
+                class="w-10 h-10 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div class="flex-col font-medium">
+              Erling Haaland
+              <div class="font-normal pb-2 text-neutral-500">
+                @Erlinghaaland
+              </div>
+            </div>
+            <div
+              class="w-20 p-2 h-8 ml-10 mt-2 flex justify-center items-center bg-neutral-100 text-black border-none border rounded-full font-medium"
+            >
+              Follow
+            </div>
+          </div>
+
+          <div class="flex mt-2 ml-4 gap-2 hover:cursor-pointer">
+            <div class="flex justify-center items-center">
+              <img
+                alt="Image"
+                draggable="true"
+                src="https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_400x400.jpg"
+                class="w-10 h-10 rounded-full css-9pa8cd"
+              />
+            </div>
+            <div class="flex-col font-medium">
+              SpaceX
+              <div class="font-normal pb-2 text-neutral-500">@SpaceX</div>
+            </div>
+            <div
+              class="w-20 p-2 h-8 ml-20 mt-2 flex justify-center items-center bg-neutral-100 text-black border-none border rounded-full font-medium hover:bg-neutral-300"
+            >
+              Follow
+            </div>
+          </div>
+
+          <div class="ml-6 mt-7 text-blue-400 hover:cursor-pointer">
+            Show more
+          </div>
+        </div>
+
+        <div class="flex-col sticky end-0 ml-12 mt-3">
+          <div
+            class="first font-light text-sm hover:cursor-pointer text-neutral-500"
+          >
+            Terms of Service | Privacy Policy | Cookie Policy |
+          </div>
+          <div
+            class="second mt-1 font-light text-sm text-neutral-500 whitespace-pre"
+          >
+            Accessibility | Ads info | More... @2026XCorp.
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
